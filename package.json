@@ -1,0 +1,13 @@
+{
+  "name": "blackframe-website",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Black Frame website and integrations",
+  "scripts": {
+    "xero:test": "node xero/test-connection.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
